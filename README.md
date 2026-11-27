@@ -71,7 +71,7 @@ Computer Science Engineering student interested in building useful software, sol
 <tr>
 <td width="50%" valign="top">
 
-### 01 / E-Grievance Redressal Portal
+### / E-Grievance Redressal Portal
 
 A full-stack platform to submit, track and manage complaints through role-based workflows.
 
@@ -84,7 +84,7 @@ A full-stack platform to submit, track and manage complaints through role-based 
 </td>
 <td width="50%" valign="top">
 
-### 02 / Dynamic Memory Visualizer
+### / Dynamic Memory Visualizer
 
 An interactive visualization of dynamic memory management concepts.
 
@@ -99,7 +99,7 @@ An interactive visualization of dynamic memory management concepts.
 <tr>
 <td colspan="2">
 
-### 03 / TenderBridge
+### / TenderBridge
 
 A platform involving authentication, MSME profiles and GeM data ingestion.
 
